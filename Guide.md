@@ -1,6 +1,6 @@
 * File Structure
 * Life Cycle
-* Draw Scene
+* Main Loop
 * User Interface
 * [Development Stack](Development Stack)
 
@@ -36,6 +36,7 @@ function onPageLoadComplete()
 gameLoop함수는 매 프레임 마다 호출이 되며, FPS(Frame per Second)의 설정에 따라서 달라진다. FPS는 다음과 같이 설정이 된다.
 
 # Main Loop
+CC메인 루프에서는 시스템의 업데이트와 렌더링의 두 부분으로 이러어 집니다. Update() 함수에서는 이벤트 처리, 케릭터의 위치 갱신, 통신처리등 여러가지 상태를 업데이트 하며, Render() 함수 에서는 게임의 렌더링에 관련된 부분을 담당 하게 됩니다. 이곳에는 배경, 케릭터 그리고 UI등을 실제로 화면에 드리게 됩니다.
 
 ```javascript
 function gameLoop()
