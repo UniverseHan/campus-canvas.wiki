@@ -1,9 +1,21 @@
+* File Structure
 * Life Cycle
 * Draw Scene
 * User Interface
 * [Development Stack](Development Stack)
 
-# Game Life Cycle
+# File Structure
+# Life Cycle
+CC의 전체적인 생명주기는 /js/GameFramework.js 에서 설정이 된다. 파일이 로드되는 순간 HTML의 load이벤트와 unload이벤트를 다음처럼 설정한다.
+```javascript
+window.addEventListener("load", onPageLoadComplete, false);
+window.addEventListener("unload", onGameDestroy, false);
+```
+
+## 초기화
+
+
+
 # Draw Scene
 # User Interface
 
