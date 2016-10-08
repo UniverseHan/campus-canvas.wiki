@@ -18,7 +18,7 @@ window.addEventListener("unload", onGameDestroy, false);
 ## 초기화
 onPageLoadComplate함수 안에서 게임에 대한 전반적인 초기화가 이루어 지는데 여기서 가장 중요한 부분은 시스템의 루프를 설정하는 것이다. 
 
-``` javascipt
+```javascript
 function onPageLoadComplete()
 {
   var FPS = 30;
@@ -32,7 +32,6 @@ function onPageLoadComplete()
 
   // ... 
 }
-
 ```
 gameLoop함수는 매 프레임 마다 호출이 되며, FPS(Frame per Second)의 설정에 따라서 달라진다. FPS는 다음과 같이 설정이 된다.
 
