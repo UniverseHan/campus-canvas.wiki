@@ -17,7 +17,8 @@ window.addEventListener("unload", onGameDestroy, false);
 
 ## 초기화
 onPageLoadComplate함수 안에서 게임에 대한 전반적인 초기화가 이루어 지는데 여기서 가장 중요한 부분은 시스템의 루프를 설정하는 것이다. 
-```javascipt
+
+``` javascipt
 function onPageLoadComplete()
 {
   var FPS = 30;
