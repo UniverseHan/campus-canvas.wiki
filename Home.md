@@ -1,5 +1,7 @@
 Welcome to the campus-canvas wiki!
 
+[[Dev Guide|Dev Guide]]
+
 # 서버 실행하기
 
 ## 의존 모듈 인스톨
