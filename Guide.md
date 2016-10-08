@@ -35,8 +35,17 @@ function onPageLoadComplete()
 ```
 gameLoop함수는 매 프레임 마다 호출이 되며, FPS(Frame per Second)의 설정에 따라서 달라진다. FPS는 다음과 같이 설정이 된다.
 
+# Main Loop
 
-# Draw Scene
+```javascript
+function gameLoop()
+{
+	Update();
+	Render();
+	frameCounter.countFrame();
+}
+```
+
 # User Interface
 
 # 의존성 관리
