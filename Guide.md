@@ -1,3 +1,11 @@
+* (Game Life Cycle)[#Game Life Cycle]
+
+# Game Life Cycle
+
+# Draw Scene
+
+# User Interface
+
 # 의존성 관리
 현재 Campus Canvas는 의존성 관리를 html페이지에서 
 ``` html 
