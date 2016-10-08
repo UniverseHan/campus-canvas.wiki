@@ -1,7 +1,7 @@
 * Life Cycle
 * Draw Scene
 * User Interface
-* (Development Stack)[Development Stack]
+* [Development Stack](Development Stack)
 
 # Game Life Cycle
 # Draw Scene
