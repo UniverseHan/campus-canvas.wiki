@@ -11,3 +11,6 @@
 
 ### 의존성 관리에 대한 네이버 D2의 글
 http://d2.naver.com/helloworld/12864
+
+### Naver D2의 webpack에 대한 글
+http://d2.naver.com/helloworld/0239818
