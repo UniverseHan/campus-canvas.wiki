@@ -1,6 +1,6 @@
 Welcome to the campus-canvas wiki!
 
-1. [[Dev Guide|Dev Guide]]
+1. [[Guide|Guide]]
 
 # 서버 실행하기
 
