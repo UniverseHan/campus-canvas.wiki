@@ -6,7 +6,10 @@
 
 # File Structure
 # Life Cycle
-CC의 전체적인 생명주기는 /js/GameFramework.js 에서 설정이 된다. 파일이 로드되는 순간 HTML의 load이벤트와 unload이벤트를 다음처럼 설정한다.
+CC의 전체적인 생명주기는 /js/GameFramework.js 에서 설정이 된다. 파일이 로드되는 순간 HTML의 [load](https://developer.mozilla.org/en-US/docs/Web/Events/load)이벤트와 
+[unload](https://developer.mozilla.org/en-US/docs/Web/Events/unload)이벤트를 다음처럼 설정한다. 
+HTML에서 제공하는 이벤트들은 [여기](https://developer.mozilla.org/en-US/docs/Web/Events)참조.
+
 ```javascript
 window.addEventListener("load", onPageLoadComplete, false);
 window.addEventListener("unload", onGameDestroy, false);
